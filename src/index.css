@@ -1,0 +1,93 @@
+/* Google Fonts - Preload */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    line-height: 1.7;
+    font-weight: 400;
+
+    color-scheme: light;
+    color: #0f172a;
+    background-color: #ffffff;
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+    background: rgba(3, 105, 161, 0.2);
+    color: #0369a1;
+}
+
+a {
+    font-weight: 500;
+    color: #0369a1;
+    text-decoration: inherit;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #0284c7;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #ffffff 0%, #f0f9ff 100%);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f0f9ff;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #0369a1, #0284c7);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #075985, #0369a1);
+}
+
+button {
+    font-family: 'Poppins', sans-serif;
+    border-radius: 12px;
+    border: 1px solid rgba(3, 105, 161, 0.2);
+    padding: 0.75em 1.5em;
+    font-size: 1em;
+    font-weight: 500;
+    background: linear-gradient(135deg, rgba(3, 105, 161, 0.05) 0%, rgba(14, 165, 233, 0.05) 100%);
+    color: #0369a1;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    border-color: rgba(3, 105, 161, 0.5);
+    background: linear-gradient(135deg, rgba(3, 105, 161, 0.1) 0%, rgba(14, 165, 233, 0.1) 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(3, 105, 161, 0.2);
+}
+
+button:focus,
+button:focus-visible {
+    outline: 3px solid rgba(3, 105, 161, 0.4);
+    outline-offset: 2px;
+}
